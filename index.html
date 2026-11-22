@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<meta name="description" content="Ashraf Scissors Hands Salon & Academy - Premium hair, beauty & grooming in Mumbai & Pune">
-<title>Ashraf Scissors Hands Salon | Mumbai & Pune</title>
+<meta name="description" content="Ashraf Scissors Hands Salon & Academy - Premium hair, beauty & grooming in Pune & Mumbai.">
+<title>Ashraf Scissors Hands Salon | Pune & Mumbai</title>
 
 <!-- RESOURCE HINTS FOR SPEED -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,11 +64,11 @@ ul{list-style:none}
   .lg\:text-left{text-align:left}.lg\:justify-start{justify-content:flex-start}
 }
 .w-full{width:100%}.w-auto{width:auto}.w-max{width:max-content}
-.h-12{height:3rem}.h-16{height:4rem}.h-40{height:10rem}.h-48{height:12rem}.h-64{height:16rem}
+.h-12{height:3rem}.h-16{height:4rem}.h-20{height:5rem}.h-40{height:10rem}.h-48{height:12rem}.h-64{height:16rem}
 .h-1{height:.25rem}.h-px{height:1px}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-4{height:1rem}.h-3{height:.75rem}
 .w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-3{width:.75rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-24{width:6rem}
 @media(min-width:768px){
-  .md\:h-16{height:4rem}.md\:h-56{height:14rem}.md\:h-64{height:16rem}.md\:h-96{height:24rem}
+  .md\:h-16{height:4rem}.md\:h-24{height:6rem}.md\:h-56{height:14rem}.md\:h-64{height:16rem}.md\:h-96{height:24rem}
   .md\:w-24{width:6rem}.md\:w-20{width:5rem}.md\:w-16{width:4rem}.md\:w-10{width:2.5rem}
   .md\:space-y-6>*+*{margin-top:1.5rem}
   .md\:gap-8{gap:2rem}.md\:gap-10{gap:2.5rem}.md\:gap-12{gap:3rem}
@@ -105,7 +105,7 @@ ul{list-style:none}
 .mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}
 .mb-8{margin-bottom:2rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}
 .mt-1{margin-top:.25rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-8{margin-top:2rem}
-.mr-2{margin-right:.5rem}.mr-3{margin-right:.75rem}.mr-4{margin-right:1rem}.ml-2{margin-left:.5rem}
+.mr-1{margin-right:.25rem}.mr-2{margin-right:.5rem}.mr-3{margin-right:.75rem}.mr-4{margin-right:1rem}.ml-2{margin-left:.5rem}
 .mx-4{margin-left:1rem;margin-right:1rem}
 .mx-auto{margin-left:auto;margin-right:auto}
 .space-y-3>*+*{margin-top:.75rem}
@@ -122,6 +122,8 @@ ul{list-style:none}
 .btn-brown:hover{background:var(--pink)}
 .card{background:#fff;border:1px solid rgba(74,59,50,.1);box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,.08)}
+.social-btn{width:2.5rem;height:2.5rem;border:1px solid var(--brown);display:flex;align-items:center;justify-content:center;color:var(--brown);transition:all .2s}
+.social-btn:hover{background:var(--pink);border-color:var(--pink);color:#fff}
 
 /* HEADER */
 header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08)}
@@ -159,6 +161,19 @@ header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 4px rgb
 .dot{width:1.5rem;height:.25rem;background:rgba(255,255,255,.4);transition:background .3s;border:0;padding:0;cursor:pointer}
 @media(min-width:768px){.dot{width:2.5rem}}
 .dot.active{background:#fff}
+
+/* TRUSTED BRANDS MARQUEE */
+.brand-marquee{position:relative;overflow:hidden;width:100%;padding:1rem 0;mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent)}
+.brand-track{display:flex;width:max-content;gap:1.5rem;animation:brandScroll 28s linear infinite}
+.brand-marquee:hover .brand-track{animation-play-state:paused}
+.brand-item{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:11.5rem;height:5.5rem;padding:.75rem 1.25rem;background:#fff;border:1px solid rgba(74,59,50,.12);border-radius:.375rem;box-shadow:0 2px 6px rgba(0,0,0,.04);transition:border-color .2s,transform .2s}
+.brand-item:hover{border-color:var(--pink);transform:translateY(-2px)}
+.brand-item img{max-height:3.5rem;max-width:9rem;width:auto;height:auto;object-fit:contain}
+.brand-item.dark-bg{background:var(--brown)}
+@keyframes brandScroll{
+  0%{transform:translateX(0)}
+  100%{transform:translateX(-50%)}
+}
 
 /* SECTIONS */
 .section-white{background:#fff}
@@ -208,6 +223,7 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
 @media(min-width:768px){.mobile-sticky{display:none}}
 
 /* MISC */
+.inline-block{display:inline-block}
 .rounded-full{border-radius:9999px}
 .rounded{border-radius:.25rem}
 .rounded-sm{border-radius:.125rem}
@@ -251,6 +267,8 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
   <symbol id="i-wa" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
   <symbol id="i-ig" viewBox="0 0 448 512"><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol>
   <symbol id="i-fb" viewBox="0 0 320 512"><path fill="currentColor" d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 512 512"><path fill="currentColor" d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 576 512"><path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></symbol>
   <symbol id="i-loc" viewBox="0 0 384 512"><path fill="currentColor" d="M215.7 499.2C267 435 384 279.4 384 192 384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 256a64 64 0 1 1 0-128 64 64 0 1 1 0 128z"/></symbol>
   <symbol id="i-check" viewBox="0 0 448 512"><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></symbol>
   <symbol id="i-star" viewBox="0 0 576 512"><path fill="currentColor" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/></symbol>
@@ -421,6 +439,38 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
         <div class="card reveal d-3"><img src="https://i.pinimg.com/736x/e5/90/20/e59020514c71bfcfd2b743da0531234f.jpg" alt="Men Facial" width="400" height="224" loading="lazy" decoding="async" style="width:100%;height:12rem;object-fit:cover"><div style="padding:1rem;text-align:center"><h4 class="serif" style="font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.25rem">Facial</h4><p style="font-size:.75rem;opacity:.7">Deep cleansing.</p></div></div>
         <div class="card reveal d-4"><img src="https://i.pinimg.com/236x/12/94/3d/12943d0ee18a501269dee29c6b1fee72.jpg" alt="Men Wax" width="400" height="224" loading="lazy" decoding="async" style="width:100%;height:12rem;object-fit:cover"><div style="padding:1rem;text-align:center"><h4 class="serif" style="font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.25rem">Waxing</h4><p style="font-size:.75rem;opacity:.7">Professional grooming.</p></div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED BRANDS SLIDER -->
+<section id="trusted-brands" class="section-white py-12" style="border-top:1px solid rgba(74,59,50,.1)">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:2rem">
+      <h2 class="sec-title">Our Trusted Brands</h2><div class="divider"></div>
+      <p class="sec-sub">We exclusively use authentic, world-renowned professional products.</p>
+    </div>
+  </div>
+  <div class="brand-marquee">
+    <div class="brand-track">
+      <!-- Set 1 -->
+      <div class="brand-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfhU2aqVPBaR6eWYsMzmyZtn-nHzKjToax0WGBvrFx8nvEYg2cVouXY60&s=10" alt="Streax Professional" loading="lazy" decoding="async"></div>
+      <div class="brand-item"><img src="https://i.jebbit.com/images/5rbs9tUv/business-images/A7wY1CSkTkRxAMjcV9rw_LOREAL-PROFESSIONNEL-PARIS-LOGO-2021-BLACK.png" alt="L'Oréal Professionnel Paris" loading="lazy" decoding="async"></div>
+      <div class="brand-item"><img src="https://theindustry.beauty/wp-content/uploads/2025/03/olaplex.jpg" alt="Olaplex" loading="lazy" decoding="async"></div>
+      <div class="brand-item"><img src="https://floractive.in/cdn/shop/files/Floractive_logo-new-2024.png?v=1714740088&width=180" alt="Floractive" loading="lazy" decoding="async"></div>
+      <div class="brand-item"><img src="https://a.storyblok.com/f/174198/3198x1078/4c2bdf5854/pilgrim-horizontal-with-tagline-cc.png/m/" alt="Pilgrim Professional" loading="lazy" decoding="async"></div>
+      <div class="brand-item dark-bg"><img src="https://www.matrixprofessional.in/-/media/project/loreal/brand-sites/matrix/apac/in/footer/matrix-logo.png?rev=237a75aae9914922bc2fe00a8c334337" alt="Matrix" loading="lazy" decoding="async"></div>
+      <div class="brand-item"><img src="https://dioneuk.com/cdn/shop/files/dione_uk_main_logo.webp?v=1766653511&width=200" alt="Dione Professional" loading="lazy" decoding="async"></div>
+      <div class="brand-item dark-bg"><img src="https://static.vecteezy.com/system/resources/previews/065/386/842/non_2x/bluesky-circle-white-logo-icon-bluesky-app-editable-transparent-background-premium-social-media-design-for-digital-download-free-png.png" alt="Bluesky" loading="lazy" decoding="async"></div>
+      <!-- Set 2 (Duplicate for seamless infinite loop) -->
+      <div class="brand-item" aria-hidden="true"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfhU2aqVPBaR6eWYsMzmyZtn-nHzKjToax0WGBvrFx8nvEYg2cVouXY60&s=10" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item" aria-hidden="true"><img src="https://i.jebbit.com/images/5rbs9tUv/business-images/A7wY1CSkTkRxAMjcV9rw_LOREAL-PROFESSIONNEL-PARIS-LOGO-2021-BLACK.png" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item" aria-hidden="true"><img src="https://theindustry.beauty/wp-content/uploads/2025/03/olaplex.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item" aria-hidden="true"><img src="https://floractive.in/cdn/shop/files/Floractive_logo-new-2024.png?v=1714740088&width=180" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item" aria-hidden="true"><img src="https://a.storyblok.com/f/174198/3198x1078/4c2bdf5854/pilgrim-horizontal-with-tagline-cc.png/m/" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item dark-bg" aria-hidden="true"><img src="https://www.matrixprofessional.in/-/media/project/loreal/brand-sites/matrix/apac/in/footer/matrix-logo.png?rev=237a75aae9914922bc2fe00a8c334337" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item" aria-hidden="true"><img src="https://dioneuk.com/cdn/shop/files/dione_uk_main_logo.webp?v=1766653511&width=200" alt="" loading="lazy" decoding="async"></div>
+      <div class="brand-item dark-bg" aria-hidden="true"><img src="https://static.vecteezy.com/system/resources/previews/065/386/842/non_2x/bluesky-circle-white-logo-icon-bluesky-app-editable-transparent-background-premium-social-media-design-for-digital-download-free-png.png" alt="" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
@@ -605,11 +655,10 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
 <!-- FOOTER -->
 <footer id="contact" class="section-white" style="padding:3rem 0 1.5rem;border-top:8px solid var(--pink)">
   <div class="container">
-    <!-- CHANGED: Enlarged Footer Logo & added Phone number below it -->
     <div class="reveal" style="display:flex;flex-direction:column;align-items:center;margin-bottom:2rem">
-      <img src="https://github.com/Growftofficial/My-tool-growft/blob/main/ashraf%20tm%20logo%20(2).png?raw=true" alt="Ashrafs" width="240" height="96" loading="lazy" class="h-20 md:h-24 w-auto" style="object-fit:contain; margin-bottom:1rem">
-      <p style="font-weight:700; font-size:1.125rem; color:var(--brown); text-align:center;">
-        <svg class="w-4 h-4 inline-block mr-1" style="color:var(--pink); margin-top:-2px"><use href="#i-phone"/></svg>
+      <img src="https://github.com/Growftofficial/My-tool-growft/blob/main/ashraf%20tm%20logo%20(2).png?raw=true" alt="Ashrafs" width="240" height="96" loading="lazy" class="h-20 md:h-24 w-auto" style="object-fit:contain;margin-bottom:1rem">
+      <p style="font-weight:700;font-size:1.125rem;color:var(--brown);text-align:center;">
+        <svg class="w-4 h-4 inline-block mr-1" style="color:var(--pink);margin-top:-2px"><use href="#i-phone"/></svg>
         +91 9137358609 - 8104730772
       </p>
     </div>
@@ -618,7 +667,6 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
       <div class="reveal d-1" style="text-align:center">
         <h3 class="serif" style="font-size:1.125rem;font-weight:700;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.1em;color:var(--pink)">Contact</h3>
         <ul style="display:flex;flex-direction:column;gap:.75rem;font-size:.875rem;align-items:center">
-          <!-- CHANGED: Updated Phone Number in Contact List -->
           <li style="display:flex;align-items:center"><svg class="w-4 h-4 mr-2" style="color:var(--pink)"><use href="#i-phone"/></svg><a href="tel:+919137358609" style="font-weight:700">+91 9137358609 - 8104730772</a></li>
           <li style="display:flex;align-items:center"><svg class="w-4 h-4 mr-2" style="color:var(--pink)"><use href="#i-mail"/></svg><a href="mailto:ashrafscissorhands@gmail.com" style="font-weight:700">ashrafscissorhands@gmail.com</a></li>
           <li style="display:flex;align-items:center"><svg class="w-4 h-4 mr-2" style="color:var(--pink)"><use href="#i-clock"/></svg><span style="font-weight:700;opacity:.8">10 AM - 9 PM</span></li>
@@ -627,9 +675,10 @@ label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;le
       <div class="reveal d-2" style="text-align:center">
         <h3 class="serif" style="font-size:1.125rem;font-weight:700;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.1em;color:var(--pink)">Follow Us</h3>
         <div style="display:flex;justify-content:center;gap:1rem">
-          <!-- CHANGED: Updated Instagram & Facebook Links -->
-          <a href="https://www.instagram.com/ashrafscissorshands/?hl=en" target="_blank" rel="noopener" style="width:2.5rem;height:2.5rem;border:1px solid var(--brown);display:flex;align-items:center;justify-content:center;color:var(--brown)" aria-label="Instagram"><svg class="w-5 h-5"><use href="#i-ig"/></svg></a>
-          <a href="https://www.instagram.com/ashrafscissorshands/?hl=en" target="_blank" rel="noopener" style="width:2.5rem;height:2.5rem;border:1px solid var(--brown);display:flex;align-items:center;justify-content:center;color:var(--brown)" aria-label="Facebook"><svg class="w-5 h-5"><use href="#i-fb"/></svg></a>
+          <a href="https://www.instagram.com/ashrafscissorshands" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><svg class="w-5 h-5"><use href="#i-ig"/></svg></a>
+          <a href="https://www.facebook.com/ashrafscissorhands/" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook"><svg class="w-5 h-5"><use href="#i-fb"/></svg></a>
+          <a href="https://x.com/ashrafscissor" target="_blank" rel="noopener" class="social-btn" aria-label="X"><svg class="w-5 h-5"><use href="#i-x"/></svg></a>
+          <a href="https://www.youtube.com/@ashrafsscissorhandssalona" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube"><svg class="w-5 h-5"><use href="#i-yt"/></svg></a>
         </div>
       </div>
     </div>
@@ -746,7 +795,7 @@ const onScrollModal = () => {
   if (!modalTriggered && window.scrollY > 300) {
     openModal();
     modalTriggered = true;
-    window.removeEventListener('scroll', onScrollModal); // Remove immediately to save memory
+    window.removeEventListener('scroll', onScrollModal);
   }
 };
 window.addEventListener('scroll', onScrollModal, { passive: true });
